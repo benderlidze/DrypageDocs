@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — Drypage</title>
-<meta name="description" content="How Drypage handles your data: no account, no ads. Your drink log and notes stay on your device; anonymous usage analytics, purchases and feedback are described here.">
+<meta name="description" content="How Drypage handles your data: no account, no ads. Your drink log and notes stay on your device; anonymous usage analytics, purchases, ad measurement and feedback are described here.">
 <meta name="theme-color" content="#f5e8d9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1d1b17" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%234a5c33'/><text x='16' y='24' font-family='Georgia,serif' font-size='21' fill='%23f5e8d9' text-anchor='middle'>D</text></svg>">
@@ -14,10 +14,10 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://benderlidze.github.io/DrypageDocs/privacy.html">
 <meta property="og:title" content="Drypage Privacy Policy">
-<meta property="og:description" content="How Drypage handles your data: no account, no ads. Your drink log and notes stay on your device; anonymous usage analytics, purchases and feedback are described here.">
+<meta property="og:description" content="How Drypage handles your data: no account, no ads. Your drink log and notes stay on your device; anonymous usage analytics, purchases, ad measurement and feedback are described here.">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Drypage Privacy Policy">
-<meta name="twitter:description" content="How Drypage handles your data: no account, no ads. Your drink log and notes stay on your device; anonymous usage analytics, purchases and feedback are described here.">
+<meta name="twitter:description" content="How Drypage handles your data: no account, no ads. Your drink log and notes stay on your device; anonymous usage analytics, purchases, ad measurement and feedback are described here.">
 <style>
   :root { color-scheme: light dark; }
   body {
@@ -79,11 +79,12 @@
 <a class="home" href="./">← Drypage</a>
 
 <h1>Privacy Policy</h1>
-<p class="updated">Drypage for iPhone and Android · last updated 21 November 2026</p>
+<p class="updated">Drypage for iPhone and Android · last updated 5 December 2026</p>
 
 <p>Drypage does not ask you to create an account and shows no ads. Your drinking log lives on
 your device. A small amount of information does leave it: anonymous usage analytics, the
-details of a purchase, and anything you choose to send through the feedback form. Each is
+details of a purchase, on iPhone which of our ads brought you to the app, and anything you
+choose to send through the feedback form. Each is
 described below, along with why.</p>
 
 <h2>What stays on your device</h2>
@@ -131,12 +132,31 @@ search keywords led to a purchase. The token comes from Apple's AdServices frame
 carries no advertising identifier, it is not used to track you across apps or websites,
 and no permission prompt is needed for it.</p>
 
+<h2>Which ad brought you (iPhone)</h2>
+<p>We advertise Drypage on Meta (Facebook and Instagram). To learn which ads bring people who
+go on to use the app, the iPhone app uses AppsFlyer Ltd. On first launch AppsFlyer receives a
+random identifier for your installation and basic device information (model, system version,
+language, IP address), and matches the install to the ad, if any, that led to it. After that
+it receives a few events: that the app was opened, that the first-launch introduction was
+finished, that the paywall was shown, and the details of a purchase (product, price and
+currency, reported by RevenueCat). AppsFlyer passes these events to Meta Platforms so that
+Meta can measure our ads and show them to people likely to find the app useful.</p>
+<p>The app asks whether it may track you. If you allow it, the device's advertising
+identifier (IDFA) is included, which lets an install be matched to an ad more precisely. If
+you do not, the identifier is not available to the app, and matching relies on Apple's
+SKAdNetwork, which reports ad results without identifying you. You can change your answer
+at any time in Settings → Privacy &amp; Security → Tracking.</p>
+<p>None of this includes how many drinks you log, your goal or weekly starting point, your
+notes, or anything else you write. AppsFlyer's privacy policy is at
+<a href="https://www.appsflyer.com/legal/privacy-policy/">appsflyer.com/legal/privacy-policy</a>,
+Meta's at <a href="https://www.facebook.com/privacy/policy/">facebook.com/privacy/policy</a>.</p>
+
 <h2>What we do not do</h2>
 <ul>
-  <li>No advertising, and no advertising identifiers.</li>
-  <li>No tracking across other apps or websites.</li>
-  <li>No selling or sharing of personal data with third parties. PostHog and RevenueCat
-  process data only on our behalf.</li>
+  <li>No ads inside the app.</li>
+  <li>No selling of personal data. PostHog and RevenueCat process data only on our behalf;
+  AppsFlyer and Meta receive only what is described above, to measure our ads.</li>
+  <li>Your drinking log and notes are never shared with anyone, advertisers included.</li>
   <li>No medical advice. Drypage is a self-tracking tool, not a medical device.</li>
 </ul>
 
@@ -145,6 +165,7 @@ and no permission prompt is needed for it.</p>
 
 <h2>Your choices and deleting your data</h2>
 <p>Reminders can be turned off in the app or in your phone's settings at any time.
+Tracking for ads can be turned off in Settings → Privacy &amp; Security → Tracking.
 "Reset everything" in the app's settings clears your pages, drink counts, notes and the
 app's local state; deleting the app removes all of it from the device.</p>
 <p>To have the analytics events linked to your installation or the feedback you sent us
